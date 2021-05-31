@@ -35,3 +35,6 @@ java -jar /var/lib/jenkins/workspace/maven-project/target/my-app-1.0-SNAPSHOT.ja
 
 
 target/surefire-reports/*.xml
+
+Store artifacts
+target/*.jar
