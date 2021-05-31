@@ -22,5 +22,5 @@ Jenkins : initialAdminPassword
 Admin credetials: admin /admin123
 
 How to install maven
- 20  apt install maven
- mvn --version
+apt install maven
+mvn --version
