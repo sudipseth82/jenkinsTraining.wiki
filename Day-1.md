@@ -18,3 +18,5 @@ systemctl status jenkins
 Jenkins url - http://40.118.190.154:8080/
 Jenkins : initialAdminPassword
 6c8ead6a44264741b4b9bfac5c20efcd
+
+Admin credetials: admin /admin123
