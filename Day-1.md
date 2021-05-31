@@ -24,3 +24,14 @@ Admin credetials: admin /admin123
 How to install maven
 apt install maven
 mvn --version
+
+Execute the jar file
+
+echo "**********************"
+echo "Deploying Jar File"
+echo "***********************"
+
+java -jar /var/lib/jenkins/workspace/maven-project/target/my-app-1.0-SNAPSHOT.jar
+
+
+target/surefire-reports/*.xml
