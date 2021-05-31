@@ -7,6 +7,8 @@ apt-get update
 apt install default-jdk
 java --version
 
+https://github.com/gopal1409/ErricssonJenkins/blob/main/Jenkins%20INstallation
+
 How to install Jenkins in ubuntu
 wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
 sudo sh -c 'echo deb https://pkg.jenkins.io/debian-stable binary/ > \
@@ -39,6 +41,7 @@ target/surefire-reports/*.xml
 Store artifacts
 target/*.jar
 
+https://github.com/jenkins-docs/simple-java-maven-app.git
 
 -- Gopal Jenkins Credentials
 http://104.211.1.210:8080/
