@@ -20,3 +20,7 @@ Jenkins : initialAdminPassword
 6c8ead6a44264741b4b9bfac5c20efcd
 
 Admin credetials: admin /admin123
+
+How to install maven
+ 20  apt install maven
+ mvn --version
