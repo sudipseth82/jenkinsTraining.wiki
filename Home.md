@@ -1,0 +1,20 @@
+VM Public IP :40.118.190.154
+Username : sudipseth Password: Kolkata@2021
+
+how to install java
+
+apt-get update
+apt install default-jdk
+java --version
+
+How to install Jenkins in ubuntu
+wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
+sudo sh -c 'echo deb https://pkg.jenkins.io/debian-stable binary/ > \
+    /etc/apt/sources.list.d/jenkins.list'
+sudo apt-get update
+sudo apt-get install jenkins
+systemctl status jenkins
+
+Jenkins url - http://40.118.190.154:8080/
+Jenkins : initialAdminPassword
+6c8ead6a44264741b4b9bfac5c20efcd
