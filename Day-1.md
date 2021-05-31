@@ -38,3 +38,8 @@ target/surefire-reports/*.xml
 
 Store artifacts
 target/*.jar
+
+
+-- Gopal Jenkins Credentials
+http://104.211.1.210:8080/
+gopal / hetal123
