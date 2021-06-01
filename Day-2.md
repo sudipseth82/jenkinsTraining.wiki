@@ -49,3 +49,5 @@ https://jenkinsci.github.io/job-dsl-plugin/#path/job
 docker exec -it gitlab_web_1 bash
 
 Relative path - @hashed/7a/61/7a61b53701befdae0eeeffaecc73f14e20b537bb0f8b91ad7c2936dc63562b25.git
+
+https://github.com/gopal1409/ErricssonJenkins
