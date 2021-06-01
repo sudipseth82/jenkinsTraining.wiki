@@ -41,3 +41,7 @@ git clone https://github.com/jenkins-docs/simple-java-maven-app.git
 ls
 cd simple-java-maven-app/
 ls
+
+
+Job DSL Help URL
+https://jenkinsci.github.io/job-dsl-plugin/#path/job
